@@ -71,8 +71,8 @@
 		<link href="https://en.wikipedia.org/wiki/John_Constable" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n80007977.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">Al Jaines</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Jaines, Al</meta>
+		<dc:contributor id="transcriber-1">Al Haines</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Haines, Al</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">Jen Haines</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Haines, Jen</meta>
